@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Documents</title>
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+<!-- //////////////////////////////////////////form////////////////////////////////////////// -->
+  <div class="w-75 mx-auto py-5 home">
+
+    <div class="form-floating mb-3">
+      <input type="text" class="form-control border-0 border-bottom" id="productName" placeholder="Product Name">
+      <label for="ProductName">Product Name:</label>
+    </div>
+
+
+    <div class="form-floating mb-3">
+      <input type="number" class="form-control border-0 border-bottom " id="productPrice" placeholder="Product Price">
+      <label for="ProductPrice">Product Price:</label>
+    </div>
+
+
+    <div class="form-floating mb-3">
+      <input type="file" class="form-control border-0 border-bottom " id="productImage" placeholder="Product Image">
+      <label for="ProductImage">Product Image:</label>
+    </div>
+
+
+    <div class="form-floating mb-3">
+      <input type="text" list="category" class="form-control border-0 border-bottom " id="productCategory"
+        placeholder="Product Price">
+      <label for="ProductCategory">Product Category:</label>
+
+      <datalist id="category">
+
+        <option value="TV">
+        <option value="Mobile">
+        <option value="Laptops">
+        <option value="Camera"></option>
+        <option value="screens">
+      </datalist>
+    </div>
+
+
+    <div class="form-floating mb-3">
+      <textarea class="form-control border-0 border-bottom " id="productDesc" placeholder="Product Image"></textarea>
+      <label for="ProductDesc">Product Description:</label>
+    </div>
+
+
+    <button onclick="addProduct()" id="addBtn" class="btn btn-outline-info w-100">Add Product</button>
+    <button onclick="updateProduct()" id="updateBtn" class="btn btn-outline-success w-100 d-none">update
+      Product</button>
+    <input type="search" placeholder="search" class="w-100 p-2 border border-3 rounded-2 mt-3 rectangle border-dark"
+      oninput="searchInput()" id="searchs">
+
+  </div>
+<!-- /////////////////////////////////////////////////////////////////////////////////////////// -->
+<!-- /////////////////////////////////product////////////////////////////////////////////////////////// -->
+
+  <div class="container">
+    <div class="row p-5 g-3" id="rowData">
+
+    </div>
+  </div>
+<!-- /////////////////////////////////////////////////////////////////////////////////////////// -->
+  <script src="js/main.js"></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
